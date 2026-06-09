@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+
+# Detectie-output naast gescande bestanden
+*.detectie.md
+
+# Model-venv (zwaar, lokaal opbouwen)
+.venv-deep/
+
+# Getrainde/onderzoeks-config (genereer lokaal met calibrate.py)
+config.json
+config_research.json
+
+# Trainingsdata: alleen de docs en de lege mapstructuur committen,
+# nooit de eigenlijke teksten (auteursrecht + grootte).
+training_data/*
+!training_data/README.md
+!training_data/manifest.example.json
+!training_data/human/
+!training_data/ai_generated/
+!training_data/test/
+training_data/human/*
+!training_data/human/.gitkeep
+training_data/ai_generated/*
+!training_data/ai_generated/.gitkeep
+training_data/test/*
+!training_data/test/human/
+!training_data/test/ai_generated/
+training_data/test/human/*
+!training_data/test/human/.gitkeep
+training_data/test/ai_generated/*
+!training_data/test/ai_generated/.gitkeep

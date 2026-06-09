@@ -1,0 +1,7 @@
+Het Servicepunt opende in 2018. Het bundelt receptie, post en helpdesk op een locatie, zodat medewerkers niet meer drie afdelingen langs hoeven. In het eerste jaar daalde het aantal losse meldingen met ongeveer een derde. Dat kwam vooral doordat mensen nu een vast aanspreekpunt hebben en niet meer hoeven te zoeken wie waarover gaat.
+
+Toch loopt niet alles soepel. De bezetting is krap bij ziekte, en de openingstijden sluiten niet aan op de avonddiensten van de productie. Iemand die om zes uur 's avonds een sleutel kwijt is, staat voor een dichte balie. We hebben dat half opgelost met een telefoonnummer voor noodgevallen, maar dat is een doekje voor het bloeden.
+
+Mobach noemt hospitality een van de vier kerntaken van FM. In de praktijk merk ik dat die taak het eerst sneuvelt als er onderbezetting is. Als er maar één iemand staat, gaat de aandacht naar de post die weg moet, niet naar de bezoeker die de weg vraagt. Dat is logisch, maar het wringt wel met hoe we onszelf naar buiten presenteren.
+
+De afdeling start in september met een pilot. Schoonmaak en groenonderhoud gaan dan naar een leverancier. De pilot loopt tot januari. Daarna besluit de directie of we doorgaan. Ik verwacht dat de kwaliteit eerst iets terugloopt voordat de nieuwe partij het pand kent. Dat heb ik bij de vorige overgang ook gezien, en toen duurde het ongeveer twee maanden voordat het weer op niveau was. Mijn advies is om de evaluatie pas in december te doen, niet in oktober, anders meet je vooral de inwerktijd.

@@ -1,0 +1,24 @@
+{
+  "_comment": "Voorbeeld van het kalibratie-formaat. Schrijf NIET met de hand; laat calibrate.py dit genereren als config.json. Zolang er geen config.json staat, draait detect_stats.py ongekalibreerd (alleen de ruwe ai_index).",
+  "logreg": {
+    "weights": {
+      "lexicon_nl": 2.91,
+      "lexicon_en": 1.10,
+      "patroon_dekking": 3.40,
+      "burstiness": 1.05,
+      "structureel": 1.80,
+      "hedging": 0.75,
+      "transitie": 0.60,
+      "chatbot": 2.20
+    },
+    "bias": -2.30
+  },
+  "drempel": 0.62,
+  "meta": {
+    "n_mens": 40,
+    "n_ai": 40,
+    "doel_fpr": 0.01,
+    "behaalde_tpr": 0.88,
+    "behaalde_fpr": 0.02
+  }
+}

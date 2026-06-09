@@ -1,0 +1,41 @@
+{
+  "_comment": "Optionele herkomst-metadata per trainingsbestand. Niet vereist voor de lus, maar handig om te weten waar data vandaan komt en om later te filteren. Kopieer naar manifest.json en vul aan.",
+  "samples": [
+    {
+      "bestand": "human/uva-scriptie-fm-01.txt",
+      "label": "human",
+      "bron": "scripties.uba.uva.nl",
+      "taal": "nl",
+      "genre": "hbo-scriptie",
+      "datum": "2019-06",
+      "ai_assisted": false
+    },
+    {
+      "bestand": "human/dbnl-multatuli-01.txt",
+      "label": "human",
+      "bron": "dbnl.org",
+      "taal": "nl",
+      "genre": "literatuur",
+      "datum": "1860",
+      "ai_assisted": false
+    },
+    {
+      "bestand": "ai_generated/fietje-essay-01.txt",
+      "label": "machine",
+      "bron": "genereer_ai_data.py (Fietje-2)",
+      "taal": "nl",
+      "genre": "hbo-essay",
+      "datum": "2026-06",
+      "ai_assisted": true
+    },
+    {
+      "bestand": "ai_generated/claude-samenvatting-01-humanized.txt",
+      "label": "machine",
+      "bron": "Claude + /humaniseer",
+      "taal": "nl",
+      "genre": "samenvatting",
+      "datum": "2026-06",
+      "ai_assisted": true
+    }
+  ]
+}
